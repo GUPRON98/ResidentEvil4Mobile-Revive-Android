@@ -1,6 +1,6 @@
 # Resident Evil 4 Mobile — Revive Edition (ARM64 Android)
 
-Port/revival **Resident Evil 4 Mobile Edition** untuk perangkat **Android modern 64-bit (`arm64-v8a`)** — kini berjalan mulus di Android 8.0 hingga Android 13/14/15+ (termasuk HP 64-bit-only) berkat runtime **ARM64 + Dynarmic A32**, lengkap dengan **Mode 60 FPS**, **Resolusi Native Layar Penuh**, **Grafis HD (Anti-Aliasing & Tekstur Anisotropic)**, serta **Menu Overlay `★ CHEAT RE4`** langsung di dalam game!
+Port/revival **Resident Evil 4 Mobile Edition** untuk perangkat **Android modern 64-bit (`arm64-v8a`)** — kini berjalan mulus di **Android 8.0 hingga Android 16** (termasuk HP 64-bit-only, sudah diuji di Android 16!) berkat runtime **ARM64 + Dynarmic A32**, lengkap dengan **Mode 60 FPS**, **Resolusi Native Layar Penuh**, **Grafis HD (Anti-Aliasing & Tekstur Anisotropic)**, serta **Menu Overlay `★ CHEAT RE4`** langsung di dalam game!
 
 ---
 
@@ -42,7 +42,7 @@ Port/revival **Resident Evil 4 Mobile Edition** untuk perangkat **Android modern
 | **Package ID** | `jjp.co.capcom.android.googleplay.Evil4` |
 | **Versi** | `1.3.1` (`versionCode 10024`) |
 | **Ukuran APK** | ~85 MB *(All-in-One, sudah termasuk data game)* |
-| **Minimum Android** | Android 8.0 (API 26) — *Target API 33 (Android 13+)* |
+| **Kompatibilitas Android** | Android 8.0 (API 26) – **Android 16** *(tested on Android 16)* |
 | **Arsitektur** | `arm64-v8a` |
 
 ## Cara Menggunakan
@@ -56,7 +56,7 @@ Port/revival **Resident Evil 4 Mobile Edition** untuk perangkat **Android modern
 
 ## English Version
 
-**Resident Evil 4 Mobile — Revive Edition** brings the classic *Resident Evil 4 Mobile Edition* back to life on **modern 64-bit Android (`arm64-v8a`)** devices (including 64-bit-only Android 13/14/15+ phones) via a native **ARM64 + Dynarmic A32** runtime, featuring **60 FPS Mode**, **Native Full-Screen Resolution**, **HD Graphics (Anti-Aliasing & Anisotropic Filtering)**, and a built-in **`★ CHEAT RE4`** in-game overlay!
+**Resident Evil 4 Mobile — Revive Edition** brings the classic *Resident Evil 4 Mobile Edition* back to life on **modern 64-bit Android (`arm64-v8a`)** devices (**Android 8.0 up to Android 16**, tested on Android 16, including 64-bit-only phones) via a native **ARM64 + Dynarmic A32** runtime, featuring **60 FPS Mode**, **Native Full-Screen Resolution**, **HD Graphics (Anti-Aliasing & Anisotropic Filtering)**, and a built-in **`★ CHEAT RE4`** in-game overlay!
 
 ### Credits & Thanks
 
